@@ -1,7 +1,10 @@
 import PolicyPage from "@/components/legal/PolicyPage";
 import { BUSINESS } from "@/lib/site";
 
-export const metadata = { title: "Privacy Policy — Viale" };
+export const metadata = {
+  title: "Privacy Policy — Viale",
+  alternates: { canonical: "/privacy" },
+};
 
 export default function PrivacyPolicyPage() {
   return (

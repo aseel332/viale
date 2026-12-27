@@ -3,7 +3,10 @@ import { AnimateIn } from "@/components/AnimateIn";
 import { getStorefrontCollections, type StorefrontCollection } from "@/lib/catalog";
 import { formatPrice } from "@/lib/product-utils";
 
-export const metadata = { title: "Collections — Viale" };
+export const metadata = {
+  title: "Collections — Viale",
+  alternates: { canonical: "/collections" },
+};
 
 // ── Themed set cards ──────────────────────────────────────────
 function SetCard({

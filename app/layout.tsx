@@ -49,7 +49,8 @@ export const metadata: Metadata = {
   authors: [{ name: "Vialé" }],
   creator: "Vialé",
   publisher: "Vialé",
-  alternates: { canonical: "/" },
+  // No canonical here: every page would inherit it and point at the homepage.
+  // Each public page sets its own `alternates.canonical` instead.
   // Icons (favicon.ico, icon.png, apple-icon.png) and social images
   // (opengraph-image.png, twitter-image.png) are auto-wired from the app/
   // directory via Next.js file conventions, so they are not listed here.
@@ -59,7 +60,8 @@ export const metadata: Metadata = {
     title: "Vialé — Luxury Fragrance Decants",
     description:
       "Try 60+ niche & designer fragrances without the full-bottle commitment. Authentic, hand-poured decants from ₹500 — shipped fast across India.",
-    url: "/",
+    // "./" resolves to the current page's path, not to the homepage.
+    url: "./",
     locale: "en_IN",
   },
   twitter: {
