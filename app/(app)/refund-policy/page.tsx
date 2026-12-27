@@ -1,7 +1,10 @@
 import PolicyPage from "@/components/legal/PolicyPage";
 import { BUSINESS } from "@/lib/site";
 
-export const metadata = { title: "Refund & Cancellation Policy — Viale" };
+export const metadata = {
+  title: "Refund & Cancellation Policy — Viale",
+  alternates: { canonical: "/refund-policy" },
+};
 
 export default function RefundPolicyPage() {
   return (

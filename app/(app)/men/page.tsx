@@ -2,6 +2,11 @@ import { AnimateIn } from "@/components/AnimateIn";
 import ProductBrowser from "@/components/shopping/ProductBrowser";
 import { getStorefrontProducts } from "@/lib/catalog";
 
+export const metadata = {
+  title: "Men — Viale",
+  alternates: { canonical: "/men" },
+};
+
 export default async function MenPage() {
   const products = await getStorefrontProducts();
 

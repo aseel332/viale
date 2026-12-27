@@ -1,7 +1,10 @@
 import PolicyPage from "@/components/legal/PolicyPage";
 import { BUSINESS } from "@/lib/site";
 
-export const metadata = { title: "Shipping Policy — Viale" };
+export const metadata = {
+  title: "Shipping Policy — Viale",
+  alternates: { canonical: "/shipping-policy" },
+};
 
 export default function ShippingPolicyPage() {
   return (

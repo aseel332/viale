@@ -1,7 +1,10 @@
 import PolicyPage from "@/components/legal/PolicyPage";
 import { BUSINESS } from "@/lib/site";
 
-export const metadata = { title: "Terms & Conditions — Viale" };
+export const metadata = {
+  title: "Terms & Conditions — Viale",
+  alternates: { canonical: "/terms" },
+};
 
 export default function TermsPage() {
   return (

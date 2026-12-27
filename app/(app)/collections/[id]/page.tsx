@@ -14,7 +14,11 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
   const collection = await getStorefrontCollectionById(id);
-  return { title: collection ? `${collection.name} — Viale Collections` : "Collection — Viale" };
+  if (!collection) return { title: "Collection — Viale" };
+  return {
+    title: `${collection.name} — Viale Collections`,
+    alternates: { canonical: `/collections/${collection.id}` },
+  };
 }
 
 const categoryLabel: Record<string, string> = {

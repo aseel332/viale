@@ -6,6 +6,8 @@ import ProductBrowser from "@/components/shopping/ProductBrowser";
 import { effectiveBasePrice, formatPrice } from "@/lib/product-utils";
 import { getStorefrontProducts, getTopPicks } from "@/lib/catalog";
 
+export const metadata = { alternates: { canonical: "/" } };
+
 // ── Seed data ────────────────────────────────────────────────
 // Fallback Top Picks shown only until the admin curates the list in the
 // dashboard (Products → "Feature in Top Picks").
